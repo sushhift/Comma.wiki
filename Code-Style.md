@@ -29,5 +29,5 @@ Each time that you were in doubt about how to name a variable or something like 
      * specific language governing permissions and limitations
      * under the License.
      *
-     * Created by Sushhi <3 on 07/2016.
+     * Created by Sushhi <3 on ${MONTH}/${YEAR}.
      */
